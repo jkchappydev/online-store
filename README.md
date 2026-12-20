@@ -45,7 +45,7 @@ make dev            # 백엔드
 make dev-frontend   # 프론트엔드 (http://localhost:3000)
 ```
 
-`spring-boot-docker-compose`가 `backend/compose.yaml`의 MySQL 컨테이너를 자동으로 기동합니다.
+`spring-boot-docker-compose`가 `backend/compose.yaml`의 MySQL 컨테이너를 자동으로 기동합니다. DB 클라이언트로 접속할 때는 `localhost:13306`을 사용합니다(로컬에 설치된 MySQL의 3306과 충돌을 피하기 위함).
 
 기본 포트는 8081입니다. 상태 확인: `GET http://localhost:8081/actuator/health`
 

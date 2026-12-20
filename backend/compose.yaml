@@ -8,4 +8,4 @@ services:
       - 'MYSQL_ROOT_PASSWORD=root-local'
       - 'TZ=Asia/Seoul'
     ports:
-      - '3306'
+      - '13306:3306'

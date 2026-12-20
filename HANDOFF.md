@@ -32,15 +32,15 @@
 - 애플리케이션 기동 확인: 성공. `/actuator/health` 200(UP), 그 외 경로 403, Docker Compose MySQL 8.4 자동 기동 확인
 - 기본 포트는 8081이다. 로컬의 다른 프로젝트(team-portal)가 8080을 사용한다
 - `make verify-frontend`: 성공 (ESLint, 타입 검사, 정적 export 빌드)
-- 프론트엔드 `/status` 화면: 백엔드 미실행 상태의 "연결 실패" 표시를 넓은·좁은 화면에서 Playwright로 확인. 백엔드 실행 중 "정상" 표시는 미확인(백엔드 미기동)
+- 프론트엔드 `/status` 화면: 백엔드 미실행 상태의 "연결 실패" 표시를 넓은·좁은 화면에서 Playwright로 확인. 백엔드 실행 중 "정상" 표시와 개발 서버 프록시(`/actuator/health` → 8081) 동작도 확인
 
 ## 다음 작업
 
 1. (완료) GitHub 업로드: https://github.com/jkchappydev/online-store (public)
-2. 백엔드 기동 상태에서 `/status` 화면의 "정상" 표시 확인
-3. 기능 구현 순서 확정 후 첫 기능부터 기능 개발 절차에 따라 진행
+2. 기능 구현 순서 확정 후 첫 기능부터 기능 개발 절차에 따라 진행
 
 ## 주의사항
 
 - 테스트 실행에는 Docker가 필요하다.
-- `compose.yaml`의 DB 계정은 로컬 개발용이다.
+- `compose.yaml`의 DB 계정은 로컬 개발용이다. 로컬 MySQL 컨테이너의 호스트 포트는 13306으로 고정했다.
+- IntelliJ에서 백엔드를 실행할 때 Working directory를 `backend/`로 지정해야 한다. 저장소 루트에서 실행하면 `backend/compose.yaml`을 찾지 못해 기동에 실패한다.
