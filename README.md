@@ -42,7 +42,7 @@ make dev
 
 `spring-boot-docker-compose`가 `backend/compose.yaml`의 MySQL 컨테이너를 자동으로 기동합니다.
 
-상태 확인: `GET /actuator/health`
+기본 포트는 8081입니다. 상태 확인: `GET http://localhost:8081/actuator/health`
 
 ## 검증
 
