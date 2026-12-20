@@ -29,7 +29,7 @@
 ## 다음 작업
 
 1. 사용자의 설계 문서 검토와 승인
-2. 커밋 메시지 확인 후 Git 초기화, GitHub 업로드
+2. (완료) GitHub 업로드: https://github.com/jkchappydev/online-store (public)
 3. 프론트엔드 프로젝트 생성 여부와 시점 결정
 4. 기능 구현 순서 확정 후 첫 기능부터 기능 개발 절차에 따라 진행
 
